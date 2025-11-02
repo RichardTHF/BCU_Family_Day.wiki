@@ -7,6 +7,6 @@
 **Student GitHub ID:** RichardTHF*  
 
 ## Game Information 
-**Game Title: **Titan Mayhem
+**Game Title:** Titan Mayhem
 **Game Description:** 40K inspired arcade game where you are trapped in a battle as a Chaos Titan vs 1000000000 Imperial Titans
 
