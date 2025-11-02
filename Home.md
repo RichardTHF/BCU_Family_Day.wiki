@@ -4,7 +4,7 @@
 **Name:** Richard Davies  
 **Student ID:** 13188948  
 **Student Email Address:** Richard.Davies2@mail.bcu.ac.uk  
-**Student GitHub ID:** RichardTHF*  
+**Student GitHub ID:** RichardTHF  
 
 ## Game Information 
 **Game Title:** Titan Mayhem  
