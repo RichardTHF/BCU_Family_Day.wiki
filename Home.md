@@ -1,9 +1,12 @@
 # Game Assset Pipeline - Documentation Wiki
 
 ## Student Information 
-*Name: Richard Davies* 
+*Name:* Richard Davies
+
 *Student ID: 13188948*
+
 *Student Email Address:* Richard.Davies2@mail.bcu.ac.uk
+
 *Student GitHub ID: RichardTHF*
 
 ## Game Information 
